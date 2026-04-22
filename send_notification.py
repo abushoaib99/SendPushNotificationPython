@@ -5,7 +5,7 @@ BROKER = "192.168.0.104" # This is my PC IP
 PORT = 1883
 TOPIC = "test/topic"
 
-client = mqtt.Client()
+client = mqtt.Client(mqtt.CallbackAPIVersion.VERSION2)
 client.connect(BROKER, PORT, 60)
 
 def send_notification(title, body):
